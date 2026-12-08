@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **JW TV continues as [JW Pocket](https://github.com/madroots/jw-pocket).** Since November 2026 development happens there: the same TV app, plus phones, tablets, Android Auto and iPhone. This repository is archived and kept for its history (July to November 2026).
+
 # JW TV
 
 [![Platform](https://img.shields.io/badge/platform-Android%20TV-FF0033?style=flat-square)](https://github.com/madroots/jwtv)
